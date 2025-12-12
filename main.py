@@ -206,3 +206,4 @@ if __name__ == "__main__":
        welcomeScreen() #show welcome screen till user press a button
        mainGame() #this is main game function
        
+       
