@@ -8,3 +8,4 @@ The Scores get updated as per player also high score will be shown.
 
 Main working is that the bird don't touch top and bottom also pipes in screen.
 
+
