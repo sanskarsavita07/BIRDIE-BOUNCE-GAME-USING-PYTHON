@@ -391,3 +391,4 @@ if __name__ == "__main__":
         show_welcome_screen()
         play_game(high_score)
         high_score = load_high_score()  # Reload in case it was updated
+        
